@@ -15,7 +15,7 @@
 
 ## Featured QA Engineering Portfolio (6 Runnable Labs & Handbooks)
 
-A cohesive 6-repository knowledge base & hands-on lab built around a simulated e-commerce & payment domain (**MiniShop ↔ Wallet ABC**) — examining quality engineering across **API, E2E UI, Pure JS, Database, CI/CD, and ISTQB Documentation**:
+A cohesive 6-repository knowledge base & hands-on lab built around a simulated e-commerce & payment domain (**MiniShop ↔ Wallet ABC**) — examining quality engineering across **API, E2E UI, JavaScript for QA, Database, CI/CD, and ISTQB Documentation**:
 
 | # | Repository | Focus & Highlights | CI Status |
 | :-: | --- | --- | :-: |
@@ -24,7 +24,7 @@ A cohesive 6-repository knowledge base & hands-on lab built around a simulated e
 | 3 | **[qa-testing-templates](https://github.com/anhdang28/qa-testing-templates)** | **11 ISTQB CTFL v4.0.1 & ISO 29119-3 templates** (Strategy, Plan, Stakeholder Q&A, Scenario, Test Case + RTM, Checklist, Bug, Manual/Auto/Perf/Completion Reports) + SDLC & team-size matrix | [![CI](https://github.com/anhdang28/qa-testing-templates/actions/workflows/verify.yml/badge.svg)](https://github.com/anhdang28/qa-testing-templates/actions/workflows/verify.yml) |
 | 4 | **[database-testing](https://github.com/anhdang28/database-testing)** | **Python + SQLite** zero-dependency lab (14 tests): schema constraints (`PK/FK/UNIQUE/CHECK`), mid-transaction rollback, SQL reconciliation (positive/negative control), JOIN fan-out & migrations | [![CI](https://github.com/anhdang28/database-testing/actions/workflows/verify.yml/badge.svg)](https://github.com/anhdang28/database-testing/actions/workflows/verify.yml) |
 | 5 | **[github-workflow-for-qa](https://github.com/anhdang28/github-workflow-for-qa)** | **CI/CD governance for QA**: PR smoke/regression gates, nightly `workflow_dispatch`, JUnit XML & Step Summary, least-privilege security & **CI-as-Code YAML policy tests** | [![CI](https://github.com/anhdang28/github-workflow-for-qa/actions/workflows/qa-ci.yml/badge.svg)](https://github.com/anhdang28/github-workflow-for-qa/actions/workflows/qa-ci.yml) |
-| 6 | **[javascript-for-qa](https://github.com/anhdang28/javascript-for-qa)** | **100% Pure JavaScript** (`node:test` + built-in `fetch`, 27 tests, zero dependencies): coercion, deep copy, Event Loop, async retry/backoff, UTC dates, secret masking, Regex traps & review cheatsheet | [![CI](https://github.com/anhdang28/javascript-for-qa/actions/workflows/verify.yml/badge.svg)](https://github.com/anhdang28/javascript-for-qa/actions/workflows/verify.yml) |
+| 6 | **[javascript-for-qa](https://github.com/anhdang28/javascript-for-qa)** | **JavaScript fundamentals & study notes for QA** (27 runnable examples with `node:test` + `fetch`): coercion, deep copy, Event Loop, async/await, UTC dates, secret masking, Regex traps & review cheatsheet | [![CI](https://github.com/anhdang28/javascript-for-qa/actions/workflows/verify.yml/badge.svg)](https://github.com/anhdang28/javascript-for-qa/actions/workflows/verify.yml) |
 
 ---
 
