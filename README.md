@@ -1,0 +1,40 @@
+# Hi, I'm Annie 👋 — QA Engineer
+
+> **Testing beyond `200 OK`.**  
+> Focused on risk-based test design, independent data oracles, reliable test automation, database integrity, CI/CD quality gates, and honest release reporting aligned with **ISTQB CTFL v4.0.1**.
+
+![Playwright](https://img.shields.io/badge/Playwright-API_%26_E2E-2EAD33?logo=playwright&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Node.js-F7DF1E?logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?logo=typescript&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman_%26_Newman-API_Suite-FF6C37?logo=postman&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL_%26_Python-DB_Testing-3776AB?logo=python&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/CI%2FCD-GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+![ISTQB](https://img.shields.io/badge/Standards-ISTQB_%26_OWASP_API-2563EB)
+
+---
+
+## Featured QA Engineering Portfolio (6 Runnable Labs & Handbooks)
+
+A cohesive 6-repository knowledge base & hands-on lab built around a simulated e-commerce & payment domain (**MiniShop ↔ Wallet ABC**) — examining quality engineering across **API, E2E UI, Pure JS, Database, CI/CD, and ISTQB Documentation**:
+
+| # | Repository | Focus & Highlights | CI Status |
+| :-: | --- | --- | :-: |
+| 1 | **[api-testing](https://github.com/anhdang28/api-testing)** | 20 endpoints, risk-based casebook, **Playwright API (14 tests)**, **Postman & Newman (17 requests)**, webhook HMAC security, AI-assisted QA playbook | [![CI](https://github.com/anhdang28/api-testing/actions/workflows/api-demo.yml/badge.svg)](https://github.com/anhdang28/api-testing/actions/workflows/api-demo.yml) |
+| 2 | **[playwright-automation-testing](https://github.com/anhdang28/playwright-automation-testing)** | Full **Playwright E2E & API framework** (37 tests: 11 unit + 18 API + 8 Chromium UI), Page Object Model, test-scoped fixtures, 5-worker parallel isolation, triage runbook | [![CI](https://github.com/anhdang28/playwright-automation-testing/actions/workflows/verify.yml/badge.svg)](https://github.com/anhdang28/playwright-automation-testing/actions/workflows/verify.yml) |
+| 3 | **[qa-testing-templates](https://github.com/anhdang28/qa-testing-templates)** | **11 ISTQB CTFL v4.0.1 & ISO 29119-3 templates** (Strategy, Plan, Stakeholder Q&A, Scenario, Test Case + RTM, Checklist, Bug, Manual/Auto/Perf/Completion Reports) + SDLC & team-size matrix | [![CI](https://github.com/anhdang28/qa-testing-templates/actions/workflows/verify.yml/badge.svg)](https://github.com/anhdang28/qa-testing-templates/actions/workflows/verify.yml) |
+| 4 | **[database-testing](https://github.com/anhdang28/database-testing)** | **Python + SQLite** zero-dependency lab (14 tests): schema constraints (`PK/FK/UNIQUE/CHECK`), mid-transaction rollback, SQL reconciliation (positive/negative control), JOIN fan-out & migrations | [![CI](https://github.com/anhdang28/database-testing/actions/workflows/verify.yml/badge.svg)](https://github.com/anhdang28/database-testing/actions/workflows/verify.yml) |
+| 5 | **[github-workflow-for-qa](https://github.com/anhdang28/github-workflow-for-qa)** | **CI/CD governance for QA**: PR smoke/regression gates, nightly `workflow_dispatch`, JUnit XML & Step Summary, least-privilege security & **CI-as-Code YAML policy tests** | [![CI](https://github.com/anhdang28/github-workflow-for-qa/actions/workflows/qa-ci.yml/badge.svg)](https://github.com/anhdang28/github-workflow-for-qa/actions/workflows/qa-ci.yml) |
+| 6 | **[javascript-for-qa](https://github.com/anhdang28/javascript-for-qa)** | **100% Pure JavaScript** (`node:test` + built-in `fetch`, 27 tests, zero dependencies): coercion, deep copy, Event Loop, async retry/backoff, UTC dates, secret masking, Regex traps & review cheatsheet | [![CI](https://github.com/anhdang28/javascript-for-qa/actions/workflows/verify.yml/badge.svg)](https://github.com/anhdang28/javascript-for-qa/actions/workflows/verify.yml) |
+
+---
+
+## How I Approach Quality Engineering
+
+- **Shift-Left Clarity:** Catch ambiguity during refinement with concrete options and risk trade-offs instead of guessing expected results.
+- **Independent Oracles Over False Greens:** Verify end-state side effects (inventory delta, order count, payment ledger, DB rollback) rather than trusting `201 Created` or UI toast messages alone.
+- **Deterministic Automation:** Enforce test-scoped data isolation, semantic locators, explicit `await`, zero `waitForTimeout`, and strict separation between `Passed (1st try)` and `Flaky (Retry-Pass)`.
+- **Transparent Release Evidence:** Separate *designed*, *automated*, and *verified* coverage, document residual risks clearly, and keep tokens/PII out of logs, traces, and reports.
+
+---
+
+<sub>*All portfolio labs use simulated domain data (`MiniShop ↔ Wallet ABC`) for learning and community sharing — no proprietary company code, credentials, or production data.*</sub>
