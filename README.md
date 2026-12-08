@@ -15,9 +15,9 @@
 
 ---
 
-## Featured QA Engineering Portfolio (10 Runnable Labs & Handbooks)
+## Featured QA Engineering Portfolio (11 Runnable Labs & Handbooks)
 
-A cohesive 10-repository knowledge base & hands-on lab built around a simulated e-commerce & payment domain (**MiniShop ↔ Wallet ABC**) — examining quality engineering across **AI Testing & Multi-Agent QA, API, E2E UI, Performance (k6), Security (OWASP API Top 10), ISTQB Foundation, QA Templates, Database, CI/CD, and JavaScript for QA**:
+A cohesive 11-repository knowledge base & hands-on lab built around a simulated e-commerce & payment domain (**MiniShop ↔ Wallet ABC**) — examining quality engineering across **AI Testing & Multi-Agent QA, API, E2E UI, Multi-Platform / Mobile / Smart TV / Store Compliance, Performance (k6), Security (OWASP API Top 10), ISTQB Foundation, QA Templates, Database, CI/CD, and JavaScript for QA**:
 
 | # | Repository | Focus & Highlights | CI Status |
 | :-: | --- | --- | :-: |
@@ -31,6 +31,7 @@ A cohesive 10-repository knowledge base & hands-on lab built around a simulated 
 | 8 | **[javascript-for-qa](https://github.com/anhdang28/javascript-for-qa)** | **JavaScript fundamentals & study notes for QA** (27 runnable examples with `node:test` + `fetch`): coercion, deep copy, Event Loop, async/await, UTC dates, secret masking, Regex traps & review cheatsheet | [![CI](https://github.com/anhdang28/javascript-for-qa/actions/workflows/verify.yml/badge.svg)](https://github.com/anhdang28/javascript-for-qa/actions/workflows/verify.yml) |
 | 9 | **[performance-testing-k6](https://github.com/anhdang28/performance-testing-k6)** | **Grafana k6 & Performance Lab** (10 tests + live k6 CI): 6 k6 scripts (`smoke`, `load`, `stress`, `spike`, `soak` open-workload, `multi-scenario` + `SharedArray` + `setup/teardown`), 4 simulated bottlenecks (`slow_db`, `pool_exhaust`, `memory_leak`), `p50/p95/p99` SLO gates & pre-flight runbook | [![CI](https://github.com/anhdang28/performance-testing-k6/actions/workflows/verify.yml/badge.svg)](https://github.com/anhdang28/performance-testing-k6/actions/workflows/verify.yml) |
 | 10 | **[security-testing-for-qa](https://github.com/anhdang28/security-testing-for-qa)** | **OWASP API Security Top 10:2023 Dual-Mode Lab** (15 tests `vulnerable` vs `hardened` proving 10/10 exploit detection & defense): BOLA, JWT `alg:none`/revocation, Mass Assignment, Rate Limit, BFLA, Double-Spend Race, SSRF, API9/API10, `.gitleaks.toml` & feature checklist/payload bank | [![CI](https://github.com/anhdang28/security-testing-for-qa/actions/workflows/verify.yml/badge.svg)](https://github.com/anhdang28/security-testing-for-qa/actions/workflows/verify.yml) |
+| 11 | **[multi-platform-and-store-testing](https://github.com/anhdang28/multi-platform-and-store-testing)** | **Multi-Platform & Store Compliance Handbook + Lab** (8 chapters, **60 Test Cases**, **14 Dual-Proof tests**): OS lifecycle, iOS/Android Mobile, iPad/Foldables, Web/mWeb/PWA, **Smart TV (10-Foot UI & D-Pad BFS)**, **Apple App Store** (`5.1.1(v)`, `PrivacyInfo`, SIWA, IAP) & **Google Play** (`targetSdk 36`, 16 KB pages, Edge-to-Edge, Vitals) | [![CI](https://github.com/anhdang28/multi-platform-and-store-testing/actions/workflows/verify.yml/badge.svg)](https://github.com/anhdang28/multi-platform-and-store-testing/actions/workflows/verify.yml) |
 
 ---
 
